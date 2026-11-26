@@ -1,6 +1,6 @@
 # Hola, soy Julián 👋
 
-Estudiante de último semestre de **Ingeniería de Sistemas** enfocado en construir productos digitales completos e integrar **Inteligencia Artificial** para resolver problemas reales de negocio.
+Estudiante de **Ingeniería de Sistemas** enfocado en construir productos digitales completos e integrar **Inteligencia Artificial** para resolver problemas reales de negocio.
 
 Me interesa el punto donde la arquitectura de software sólida se encuentra con la experiencia de usuario y la automatización inteligente. Me he enfocado en proyectos **Web y Java**, pero tengo conocimientos, confianza y *tokens* suficientes para mirar otros horizontes.
 
